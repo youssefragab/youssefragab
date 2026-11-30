@@ -115,7 +115,7 @@ I'm open to senior software development positions, technical leadership opportun
 
 **Passionate about technology. Driven by challenges. Focused on building solutions that matter.**
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Hire%20Me-Available-84CC16?style=for-the-badge" alt="Hire me" /></a>
+<a href="https://www.linkedin.com/in/youssefragab"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect" /></a>
+<a href="mailto:youssefmousa2001@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-Available-84CC16?style=for-the-badge" alt="Hire me" /></a>
 
 </div>
