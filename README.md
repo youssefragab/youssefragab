@@ -93,8 +93,8 @@ I turn complex business requirements into reliable, scalable and user-friendly d
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefragab&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-  <img height="170" src="https://streak-stats.demolab.com?user=youssefragab&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="GitHub Contributions" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefragab&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img height="140" src="https://streak-stats.demolab.com?user=youssefragab&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="GitHub Contributions" />
 </p>
 
 ---
